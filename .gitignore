@@ -1,0 +1,24 @@
+# Python / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# PyInstaller build outputs
+build/
+dist/
+*.spec
+
+# Large offline assets & local wheels
+wheels/
+models/
+bin/
+
+# Local config / caches / OS files
+config.json
+songs.json
+*.log
+.DS_Store
+Thumbs.db
